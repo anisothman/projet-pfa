@@ -3,14 +3,6 @@
 ## Description
 Outil d'analyse automatique d'entreprises via Google (SerpAPI) et IA (Gemini).
 
-## Equipe
-- Maram
-- Anis
-- Isra
-- Hiba
-- Tasnim
-- Nourhene
-
 ## Installation
 1. Cloner le repo :
 git clone https://github.com/anisothman/projet-pfa.git
